@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 40px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero {
+            height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to right, #3498db, #8e44ad);
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p{
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: white;
+            color: #2c3e50;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        @media (max-wodth:768px) {
+
+            nav{
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav ul{
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .hero h1{
+                font-size: 30px;
+            }
+
+            .hero p{
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Tish</h2>
+            <ul>
+                <li><a href="#">Home</li>
+                <li><a href="#">Services</li>
+                <li><a href="#">About</li>
+                <li><a href="#">Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Responsive Landing Page</h1>
+            <p>This page adjusts automatically for mobile,tablet, and desktop screens.</p>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+    </section>
+    
+</body>
+</html>

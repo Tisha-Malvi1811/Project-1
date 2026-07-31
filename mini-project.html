@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+        }
+
+        .hero {
+            background: linear-gradient(to right, #3498db, #8e44ad);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size:18px;
+            margin-bottom:20px;
+        }
+        
+        .btn{
+            display:inline-block;
+            padding:12px 24px;
+            background:white;
+            color:#2c3e50;
+            text-decoration:none;
+            border-radius:5px;
+        }
+        
+        .section{
+            padding:50px 20px;
+            text-align:center;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:30px;
+        }
+
+        .card{
+            background:white;
+            width:250px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img{
+            width:80px;
+            height:80px;
+            border-radius:50%;
+            object-fit:cover;
+            margin-bottom:10px;
+        }
+
+        footer{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+
+        @media (max-width:768px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+            .card {
+                width: 100%;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h2>My Website</h2>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to my Website</h1>
+        <p>A simple responsive website created using HTML and CSS.</p>
+        <a href="#" class="btn">Explore</a>
+    </section>
+
+    <section class="section">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Responsive and modern web page design.</p>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>Simple websites using HTML and CSS.</p>
+            </div>
+
+            <div class="card">
+                <h3>Support</h3>
+                <p>Basic maintenance and updates.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Pricing</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Basic</h3>
+                <p>₹499</p>
+            </div>
+
+            <div class="card">
+                <h3>Standard</h3>
+                <p>₹999</p>
+            </div>
+
+            <div class="card">
+                <h3>Premium</h3>
+                <p>₹1999</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Client Reviews</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="pic1.jpg" alt="client 1">
+                <p>Great website design and easy to use.</p>
+            </div>
+
+            <div class="card">
+                <img src="pic3.jpg" alt="client 2">
+                <p>Responsive layout works on all devices.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Designed with HTML and CSS for practice purposes.</p>
+    </footer>
+
+    
+</body>
+</html>

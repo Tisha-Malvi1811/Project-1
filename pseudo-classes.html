@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo Classes Practice</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            padding: #f4f4f4;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background: #2c80b4;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            margin-top: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        input:focus {
+            border: 2px solid #3498db;
+            outline: none;
+        }
+
+        ul {
+            margin-top: 25px;
+            padding: 0;
+            width: 250px;
+        }
+
+        li {
+            list-style: none;
+            padding: 10px;
+            background: white;
+            margin-bottom: 5px;
+        }
+
+        li:nth-child(2) {
+            background: #d6eaf8;
+        }
+       
+    </style>
+</head>
+<body>
+    <h2>Pseudo Classes Example</h2>
+    <button class="btn">Hover Me</button>
+
+    <br><br>
+
+    <input type="text" placeholder="Click here">
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+    </ul>
+    
+</body>
+</html>

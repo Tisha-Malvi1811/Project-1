@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Practice</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        .box {
+            width: 80px;
+            height: 80px;
+            background-color: #3498db;
+            border-radius: 10px;
+            animation: slide 2s infinite alternate;
+        }
+
+        @keyframes slide {
+            from {
+                margin-left: 0;
+            }
+            to {
+                margin-left: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Animation Example</h2>
+    <div class="box"></div>
+    
+</body>
+</html>
